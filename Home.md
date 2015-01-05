@@ -1,1 +1,1 @@
-http://romage.myjetbrains.com/youtrack/issues?q=project%3A+{Report+To+Me}
+http://romage.myjetbrains.com/youtrack/rest/agile/ReportToMeKanban-1/sprint/Unscheduled
