@@ -1,1 +1,1 @@
-http://romage.myjetbrains.com/youtrack/editProject/ReportToMe
+http://romage.myjetbrains.com/youtrack/issues?q=project%3A+{Report+To+Me}
