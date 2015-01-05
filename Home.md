@@ -1,1 +1,1 @@
-Welcome to the ReportToMe wiki!
+http://romage.myjetbrains.com/youtrack/editProject/ReportToMe
